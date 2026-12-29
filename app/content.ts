@@ -7,8 +7,7 @@ export const methods = [
   {
     id: "research",
     title: "Research",
-    icon: "research",
-    line: "Independent evidence for better energy and climate decisions.",
+    line: "Evidence for energy and climate decisions.",
     photo: "team",
     detail:
       "We investigate the cost, reliability and environmental impact of energy choices. Our approach starts with a clear question, makes methods and limitations visible and welcomes independent review.",
@@ -20,8 +19,7 @@ export const methods = [
   {
     id: "education",
     title: "Education",
-    icon: "education",
-    line: "Making energy and climate knowledge accessible to all.",
+    line: "Practical guides for schools and communities.",
     photo: "people",
     detail:
       "We translate research into practical lessons for students, educators and communities. Workshops, teaching materials and public discussions can help people use evidence in their own decisions.",
@@ -33,8 +31,7 @@ export const methods = [
   {
     id: "policy",
     title: "Policy advocacy",
-    icon: "policy",
-    line: "Bringing evidence into public policy and debate.",
+    line: "Independent analysis for public debate.",
     photo: "city",
     detail:
       "We bring independent analysis and community experience to public consultations. Our policy work examines who pays for a change, who benefits and what evidence would show that implementation has begun.",
@@ -46,8 +43,7 @@ export const methods = [
   {
     id: "community",
     title: "Community action",
-    icon: "environment",
-    line: "Testing practical solutions with local communities.",
+    line: "Local solutions shaped by residents.",
     photo: "forest",
     detail:
       "A local need or an unanswered research question guides each proposed pilot. Residents help define the goals, choose indicators and plan for maintenance. What we learn informs future research and policy recommendations.",
@@ -56,7 +52,7 @@ export const methods = [
     action: "See project concepts",
     to: "/projects/",
   },
-];
+] as const;
 export const themes = [
   {
     title: "Sustainable energy and energy transition",

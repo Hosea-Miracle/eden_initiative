@@ -12,7 +12,9 @@ export function Footer() {
                 loading="lazy"
                 className="footlogo"
                 alt={name}
-                src="/assets/EDEN_White.svg"
+                src="/assets/eden-reversed.png"
+                width={542}
+                height={393}
               />
             </a>
             <p>

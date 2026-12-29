@@ -1,5 +1,5 @@
 import { methods, pages, themes, vision, mission, values, name } from "./content";
-import { Involve, Photo } from "./shared";
+import { Involve, MethodIcon, Photo } from "./shared";
 import { Interest } from "./interest";
 import { Directory } from "./directory";
 
@@ -73,11 +73,7 @@ function Work() {
             <Photo photo={m.photo} />
           </div>
           <div>
-            <img
-              className="methodicon"
-              src={"/assets/" + m.icon + ".svg"}
-              alt=""
-            />
+            <MethodIcon id={m.id} />
             <h2>{m.title}</h2>
             <p>{m.detail}</p>
             <blockquote>{m.question}</blockquote>
@@ -153,7 +149,9 @@ export function Inner({ slug }: { slug: string }) {
             <img
               className="campaign"
               alt={name}
-              src="/assets/EDEN_Primary_Vegetation.svg"
+              src="/assets/eden-stacked.png"
+              width={465}
+              height={331}
             />
           </div>
           <div>
@@ -196,8 +194,8 @@ export function Inner({ slug }: { slug: string }) {
         <p>
           The imagery is AI-generated for illustration. The people shown do not
           represent identified members of EDEN, partners or project
-          participants. Wordmarks, colours and line icons come from EDEN’s 2026
-          identity package.
+          participants. The logos and colours follow EDEN’s Connected Nexus
+          identity guidelines. Interface icons come from Lucide.
         </p>
       </div>
     ),

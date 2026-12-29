@@ -1,6 +1,6 @@
 import { Sun, Earth } from "lucide-react";
 import { methods, themes, readers, name, projects } from "./content";
-import { Cards, Involve } from "./shared";
+import { Cards, Involve, MethodIcon } from "./shared";
 import { Hero, Focus } from "./highlights";
 import { pageMetadata, organisation } from "./seo";
 
@@ -24,9 +24,9 @@ export default function Home() {
         <div className="wrap">
           {methods.map((m) => (
             <a key={m.id} href={"/work/#" + m.id}>
-              <img alt="" src={"/assets/" + m.icon + ".svg"} />
+              <MethodIcon id={m.id} />
               <div>
-                <h3>{m.title}</h3>
+                <h2>{m.title}</h2>
                 <p>{m.line}</p>
               </div>
             </a>

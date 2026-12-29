@@ -9,7 +9,7 @@ export const metadata = {
   title: { default: name, template: "%s | EDEN" },
   description:
     "An African think tank working on sustainable energy, climate action and a just transition through research, education and policy advocacy.",
-  icons: { icon: "/assets/favicon.svg" },
+  icons: { icon: "/optimized/icon.png", apple: "/optimized/apple-touch-icon.png" },
 };
 export default function Root({ children }: { children: React.ReactNode }) {
   return (
@@ -17,9 +17,9 @@ export default function Root({ children }: { children: React.ReactNode }) {
       <head>
         <link
           rel="preload"
-          href="/assets/Montserrat_700Bold.ttf"
+          href="/assets/montserrat-latin.woff2"
           as="font"
-          type="font/ttf"
+          type="font/woff2"
           crossOrigin="anonymous"
         />
       </head>

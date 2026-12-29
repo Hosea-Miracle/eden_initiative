@@ -10,7 +10,7 @@ export const organisation = {
   name,
   alternateName: "EDEN",
   url: origin + "/",
-  logo: origin + "/assets/EDEN_Primary_Solid.svg",
+  logo: origin + "/assets/eden-horizontal.png",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Ibadan",
@@ -26,7 +26,7 @@ export function pageMetadata(path: string, title: string, description: string): 
     url: origin + "/optimized/share.jpg",
     width: 1200,
     height: 630,
-    alt: "Solar energy in Africa, an illustration for EDEN",
+    alt: name,
   };
   return {
     title,

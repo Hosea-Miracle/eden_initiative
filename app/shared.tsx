@@ -1,5 +1,17 @@
 import { readers, themes } from "./content";
-import { HandHeart, Handshake, Users } from "lucide-react";
+import { BookOpen, FileChartColumn, HandHeart, Handshake, Landmark, Users, UsersRound } from "lucide-react";
+
+const methodIcons = {
+  research: FileChartColumn,
+  education: BookOpen,
+  policy: Landmark,
+  community: UsersRound,
+};
+
+export function MethodIcon({ id }: { id: keyof typeof methodIcons }) {
+  const Icon = methodIcons[id];
+  return <Icon className="methodicon" aria-hidden="true" strokeWidth={1.5} />;
+}
 
 export function Photo({ photo }: { photo: string }) {
   return (

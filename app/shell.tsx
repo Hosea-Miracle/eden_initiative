@@ -72,10 +72,10 @@ export function Header() {
         <a className="brand" href="/" aria-label="EDEN home">
           <picture>
             <source
-              media="(max-width:600px)"
-              srcSet="/assets/EDEN_Wordmark_Only.svg"
+              media="(max-width:374px)"
+              srcSet="/assets/eden-symbol.png"
             />
-            <img src="/assets/EDEN_Primary_Solid.svg" alt={name} />
+            <img src="/assets/eden-horizontal.png" width={1141} height={330} alt={name} />
           </picture>
         </a>
         <nav className={mobile ? "opened" : ""} id="nav" aria-label="Main">
