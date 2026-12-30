@@ -357,9 +357,9 @@ export const pages: Record<string, [string, string, string]> = {
     "EDEN Initiative for Sustainable Development is based in Ibadan, Oyo State, Nigeria.",
   ],
   newsletter: [
-    "Newsletter",
-    "EDEN updates",
-    "Choose the research, policy and programme updates you would like to receive.",
+    "The EDEN Brief",
+    "The EDEN Brief",
+    "EDEN’s publication for research, policy and action on sustainable energy and climate.",
   ],
   privacy: [
     "Privacy",
