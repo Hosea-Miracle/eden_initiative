@@ -2,6 +2,7 @@ import { methods, pages, themes, vision, mission, values, name } from "./content
 import { Involve, MethodIcon, Photo } from "./shared";
 import { Interest } from "./interest";
 import { Directory } from "./directory";
+import { Brief } from "./brief";
 
 function About() {
   return (
@@ -127,7 +128,7 @@ function News() {
       <h3>Upcoming events</h3>
       <p>There are no confirmed events to display.</p>
       <a className="uline" href="/newsletter/">
-        Explore newsletter options
+        Discover The EDEN Brief
       </a>
     </div>
   );
@@ -141,6 +142,7 @@ export function Inner({ slug }: { slug: string }) {
     knowledge: <Directory />,
     projects: <Directory isProjects />,
     news: <News />,
+    newsletter: <Brief />,
     involved: (
       <>
         <Involve />
@@ -185,10 +187,12 @@ export function Inner({ slug }: { slug: string }) {
       <div className="narrow">
         <h2>Your information</h2>
         <p>
-          Form entries remain in the open page until you leave or reset it. You
-          can download a draft to your device. No account, subscription,
-          donation or application is created. Use fictional details when
-          testing.
+          Preview contact, volunteering, partnership and donation forms remain
+          on your device and do not create applications, payments or messages.
+          Use fictional details when testing. If the newsletter signup is
+          available, its embedded form and external subscription links are
+          operated by Substack, subject to its privacy policy and terms.
+          EDEN does not collect your email through the local preview forms.
         </p>
         <h3>Photography and identity</h3>
         <p>

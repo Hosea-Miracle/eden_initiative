@@ -34,7 +34,7 @@ const groups = [
       ["Volunteer", "/volunteer/"],
       ["Partner with us", "/partner/"],
       ["Financial partnerships", "/partner/?interest=funding"],
-      ["Newsletter", "/newsletter/"],
+      ["The EDEN Brief", "/newsletter/"],
     ],
   },
   { label: "Contact", url: "/contact/" },

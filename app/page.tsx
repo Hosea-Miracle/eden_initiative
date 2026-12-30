@@ -2,6 +2,7 @@ import { Sun, Earth } from "lucide-react";
 import { methods, themes, readers, name, projects } from "./content";
 import { Cards, Involve, MethodIcon } from "./shared";
 import { Hero, Focus } from "./highlights";
+import { BriefTeaser } from "./brief";
 import { pageMetadata, organisation } from "./seo";
 
 export const metadata = pageMetadata(
@@ -47,6 +48,7 @@ export default function Home() {
           <Cards rows={readers.slice(0, 3)} />
         </div>
       </section>
+      <BriefTeaser />
       <Focus />
       <section className="light">
         <div className="wrap split pad">

@@ -13,13 +13,17 @@ const pages = new Set();
 
 // Next emits inline bootstrap data unique to each static document. Generate
 // hashes from the final bytes, including the error pages, on every build.
-function protect(html) {
+function protect(html, route) {
   html = html.replace(/<meta http-equiv="Content-Security-Policy" content="[^"]*"\/>/i, "");
   const hashes = new Set();
   for (const [, code] of html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)) {
     if (!code) continue;
     const hash = createHash("sha256").update(code.replace(/\r\n?/g, "\n")).digest("base64");
     hashes.add("'sha256-" + hash + "'");
+  }
+  const frames = [...html.matchAll(/<iframe\b[^>]*\ssrc="([^"]+)"/gi)].map((m) => m[1]);
+  for (const frame of frames) {
+    assert(route === "/newsletter/" && /^https:\/\/[a-z0-9-]+\.substack\.com\/embed$/.test(frame), "Unapproved iframe: " + frame);
   }
   const policy = [
     "default-src 'none'",
@@ -28,6 +32,7 @@ function protect(html) {
     "img-src 'self' data:",
     "font-src 'self'",
     "connect-src 'self'",
+    "frame-src " + (frames.length ? [...new Set(frames.map((frame) => new URL(frame).origin))].join(" ") : "'none'"),
     "form-action 'none'",
     "base-uri 'none'",
     "object-src 'none'",
@@ -73,7 +78,7 @@ for (const file of readdirSync(root, { recursive: true })) {
       assert(read(local).includes('id="' + target.hash.slice(1) + '"'), "Missing anchor " + link);
     }
   }
-  writeFileSync(join(root, file), protect(html));
+  writeFileSync(join(root, file), protect(html, route));
 }
 assert.deepEqual(pages, urls, "Sitemap contains unbuilt routes");
 assert(existsSync("out/optimized/share.jpg"));
